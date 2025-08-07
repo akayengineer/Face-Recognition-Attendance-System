@@ -81,7 +81,7 @@ Close the application securely
 
 🔧 **Technologies**
 
-Python
+Python 3.13.4
 
 OpenCV
 
@@ -126,7 +126,7 @@ Functional buttons are available: Save, Update, Delete, Reset, Add Photo Sample.
 <img width="1366" height="768" alt="1 (5)" src="https://github.com/user-attachments/assets/efbd3f56-2ed5-4cc9-9b8f-74add136dcd8" />
 
 
-Clicking on “Add Photo Sample” activates the webcam and captures approximately 100 face images of the student.
+Clicking on “Add Photo Sample” or “Upload Photo Sample” activates the webcam and captures approximately 100 face images of the student.
 
 These images are stored in the data/ folder automatically.
 
@@ -147,7 +147,7 @@ Clicking “Face Detector” opens a live video stream that performs face detect
 
 “Face Recognition” opens the camera and identifies faces using the trained model:
 
-If face matches → Green box + shows Name & ID → Attendance automatically saved into Excel file.
+If face matches → Green box + shows Name, Roll No, Dept, & ID → Attendance automatically saved into Excel file.
 
 If face does not match → Red box + displays Unknown Person.
 
