@@ -1,5 +1,18 @@
 # Face-Recognition-Attendance-System
-This Python-based software is used to mark attendance automatically using facial recognition technology. It is developed using OpenCV, Tkinter GUI, LBPH algorithm, and Haar Cascade Classifier.
+An end-to-end applied AI system designed for automated attendance using face recognition. 
+The project showcases the full AI lifecycle—from data acquisition and feature extraction 
+to model training, real-time inference, and deployment within a desktop GUI application.
+## 📊 System Architecture
+
+[AI Pipeline Diagram]
+<img width="1024" height="1536" alt="file_000000004dc072098f3325e3bfaf73b6" src="https://github.com/user-attachments/assets/fb3037f0-c032-47f6-a442-e566038bb1fe" />
+*Figure: High-level architecture showing data collection, model training, and real-time face recognition with attendance automation.*
+
+## 🔄 AI Workflow
+
+[AI Workflow]
+<img width="1024" height="1536" alt="file_000000006eb872098143cf8becc2434e" src="https://github.com/user-attachments/assets/970394d5-249a-4a66-9af7-9947bbc4201f" />
+
 
 ## 📁 Project Structure
 
@@ -81,17 +94,35 @@ Close the application securely
 
 🔧 **Technologies**
 
-Python 3.13.4
+- Python 3.13.4
+- OpenCV (Face Detection & Recognition)
+- LBPH Algorithm (Face Recognition Model)
+- Haar Cascade Classifier (Face Detection)
+- Tkinter (GUI)
+- NumPy (Image Processing)
+- Excel / CSV (Attendance Storage)
 
-OpenCV
+## 🧠 AI Pipeline Overview
 
-Tkinter
+1. Face Data Collection  
+   - Student face samples are captured using a webcam  
+   - Images are stored in the `data/` directory
 
-NumPy
+2. Data Preprocessing  
+   - Face detection is performed using Haar Cascade Classifier  
+   - Detected faces are converted to grayscale images
 
-CSV / Excel
+3. Model Training  
+   - The LBPH (Local Binary Pattern Histogram) algorithm is used for training  
+   - The trained model is saved as `classifier.xml`
 
-Haarcascade XML
+4. Real-Time Inference  
+   - Live webcam feed is used to detect and recognize faces  
+   - Known faces are highlighted with a green box, unknown faces with a red box
+
+5. Attendance Automation  
+   - Attendance is automatically marked with date and time  
+   - Records are stored in Excel and CSV formats
 
 📁 **Project Workflow**
 
@@ -185,8 +216,8 @@ Clicking Export saves the current attendance report as a .csv file for that day.
 
 “Exit” button safely closes the entire application after confirmation.
 
-👨‍💻 **Developer**
+## 👨‍💻 Developer
 
-Er. Amit Kumar
-
-Email: akayengineer@gmail.com
+**Er. Amit Kumar**  
+Applied AI & Automation Enthusiast  
+📧 Email: akayengineer@gmail.com
